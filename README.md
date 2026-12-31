@@ -71,8 +71,8 @@ int main()
 Clone the repository and run `main.cpp` to test all implemented data structures:
 
 ```bash
-git clone https://github.com
-cd YOUR-REPO-NAME
+git clone https://github.com/ishantmahadik2004/Generalised-Data-Structures-Library.git
+cd Generalised-Data-Structures-Library
 g++ main.cpp -o test_suite
 ./test_suite
 ```
