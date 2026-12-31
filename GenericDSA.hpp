@@ -147,7 +147,6 @@ class Queue
 template <class T>
 SinglyLL<T> :: SinglyLL()
 {
-    std::cout<<"Inside Constructor of SinglyLL \n";
     this->first =  NULL;
     this->iCount = 0;
 }
@@ -394,7 +393,6 @@ void SinglyLL<T> :: DeleteAtPos(int iPos)
 template <class T>
 SinglyCL<T> :: SinglyCL()
 {
-    std::cout<<"Inside constructor of SinglyCL \n";
     this->first = NULL;
     this->last = NULL;
     this->iCount = 0;
@@ -647,7 +645,6 @@ void SinglyCL<T> :: DeleteAtPos(int iPos)
 template <class T>
 DoublyLL<T> :: DoublyLL()
 {
-    std::cout<<"Inside constructor of DoublyLL \n";
     this->first = NULL;
     this->last = NULL;
     this->iCount = 0;
@@ -889,7 +886,6 @@ void DoublyLL<T> :: DeleteAtPos(int iPos)
 template <class T>
 DoublyCL<T> :: DoublyCL()
 {
-    std::cout<<"Inside constructor of DoublyCL \n";
     this->first = NULL;
     this->last = NULL;
     this->iCount = 0;
@@ -1150,7 +1146,6 @@ void DoublyCL<T> :: DeleteAtPos(int iPos)
 template <class T>
 Stack<T> :: Stack()
 {
-    std::cout<<"Inside constructor of Stack \n";
     this->first = NULL;
     this->iCount = 0;
 }
@@ -1241,7 +1236,6 @@ int Stack<T> :: Count()
 template <class T>
 Queue<T> :: Queue()
 {
-    std::cout<<"Inside constructor of Queue \n";
     this->first = NULL;
     this->iCount = 0;
 }
